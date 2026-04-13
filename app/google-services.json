@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "904534105690",
+    "firebase_url": "https://usuarios-4bc02-default-rtdb.firebaseio.com",
+    "project_id": "usuarios-4bc02",
+    "storage_bucket": "usuarios-4bc02.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904534105690:android:6c3fb5ac2683368d804263",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOda_yf1YNGJ0_jiLHKzC2Yo8qR8yzQXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904534105690:android:1b9ae4b676ede24c804263",
+        "android_client_info": {
+          "package_name": "com.example.myepicapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOda_yf1YNGJ0_jiLHKzC2Yo8qR8yzQXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904534105690:android:3fbe76ee79505b80804263",
+        "android_client_info": {
+          "package_name": "com.example.secondlogin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOda_yf1YNGJ0_jiLHKzC2Yo8qR8yzQXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
